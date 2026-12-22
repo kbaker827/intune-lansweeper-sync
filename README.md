@@ -1,5 +1,7 @@
 # Intune-Lansweeper-Sync
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 PowerShell script to synchronize device data from Microsoft Intune to Lansweeper using Microsoft Graph API and Lansweeper GraphQL API.
 
 ## 🎯 Features
